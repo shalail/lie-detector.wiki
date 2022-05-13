@@ -1,7 +1,6 @@
 Welcome to the lie-detector wiki. 
 # Project Description 
-    For this project, I have designed and built a prototype for lie      detector. 
-The purpose of this project is to be able to discover if the user is lying or saying the truth. 
+    For this project, I have designed and built a prototype for lie      detector. The purpose of this project is to be able to discover if the user is lying or saying the truth. 
 Our skin is a great thing to know that once the person is actually saying the truth due to the rate our skin which can determine by 60. A good example of this game would be by playing with friends to know their truth about a specific topic.
 
 # **Components**

@@ -23,8 +23,9 @@ Our skin is a great thing to know that once the person is actually saying the tr
 
 # My design
 ![Lie no light ](https://user-images.githubusercontent.com/81600163/168393759-d9cc1c64-78f9-414b-8a91-31b102cc21c0.jpeg)
+![lie](https://user-images.githubusercontent.com/81600163/168395998-29adc754-1362-41ea-bede-f2cc5d2fc499.jpeg)
 
-![Lie with light](https://user-images.githubusercontent.com/81600163/168393767-25b11c6c-d52e-4c08-b34a-3604b014cf89.jpeg)
+
 
 # **Reference**
 

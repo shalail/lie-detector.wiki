@@ -20,6 +20,7 @@ Our skin is a great thing to know that once the person is actually saying the tr
 
 
 # **Reference**
+
 https://www.instructables.com/Arduino-Lie-Detector/ https://www.electronicsweekly.com/blogs/gadget-master/arduino/building-arduino-lie-detector-test-2017-10/
 https://create.arduino.cc/projecthub/BuildItDR/arduino-lie-detector-a0b914
 

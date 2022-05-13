@@ -19,7 +19,7 @@ Our skin is a great thing to know that once the person is actually saying the tr
  8. 3 LED lights. 
 
 # Cost
-  The ATmega328P Microcontroller Board was ordered from Amazon and the link is below. 
+  The ATmega328P Microcontroller Board was purchased from Amazon and the link is below. 
     https://www.amazon.com/gp/product/B00NLAMS9C/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1
 
 # Design 

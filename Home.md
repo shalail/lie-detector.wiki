@@ -22,7 +22,8 @@ Our skin is a great thing to know that once the person is actually saying the tr
 ![FLB6AYEIRSB5UNR LARGE](https://user-images.githubusercontent.com/81600163/168393210-23ac74ea-232b-485b-ab0c-a13059296ea2.jpg)
 
 # My design
-![Lie no light ](https://user-images.githubusercontent.com/81600163/168393759-d9cc1c64-78f9-414b-8a91-31b102cc21c0.jpeg)
+![Lie with light](https://user-images.githubusercontent.com/81600163/168396056-b2bd7be0-388f-44fc-a2e0-03dd20395259.jpeg)
+
 ![lie](https://user-images.githubusercontent.com/81600163/168395998-29adc754-1362-41ea-bede-f2cc5d2fc499.jpeg)
 
 

@@ -18,6 +18,13 @@ Our skin is a great thing to know that once the person is actually saying the tr
  7. Arduino Uno software. 
  8. 3 LED lights. 
 
+# Design 
+![FLB6AYEIRSB5UNR LARGE](https://user-images.githubusercontent.com/81600163/168393210-23ac74ea-232b-485b-ab0c-a13059296ea2.jpg)
+
+# My design
+![Lie no light ](https://user-images.githubusercontent.com/81600163/168393759-d9cc1c64-78f9-414b-8a91-31b102cc21c0.jpeg)
+
+![Lie with light](https://user-images.githubusercontent.com/81600163/168393767-25b11c6c-d52e-4c08-b34a-3604b014cf89.jpeg)
 
 # **Reference**
 

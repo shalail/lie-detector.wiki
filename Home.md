@@ -5,7 +5,7 @@ Welcome to the lie-detector wiki.
 
 For this project, I have designed and built a prototype for lie-detector. 
 The purpose of this project is to be able to discover if the user is lying or saying the truth. 
-Our skin is a great thing to know that once the person is actually saying the truth due to the rate our skin which can determine by 60.
+Our skin is a great thing to know that once the person is actually saying the truth due to the rate our skin can determine by 60.
  A good example of this game would be by playing with friends to know their truth about a specific topic.
 
 # **Components**
@@ -17,6 +17,10 @@ Our skin is a great thing to know that once the person is actually saying the tr
  6. Random box for decuration.  
  7. Arduino Uno software. 
  8. 3 LED lights. 
+
+# Coding. 
+The coding part was not difficult as I thought due to some examples being posted online which helped to run the project by taking them as references. There is no library was found online to be used for this project. If you want to take a look at the sources there are useful information and more knowledge about the lie detector. 
+
 
 # Cost
   The ATmega328P Microcontroller Board was purchased from Amazon and the link is below. 

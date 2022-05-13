@@ -18,6 +18,8 @@ Our skin is a great thing to know that once the person is actually saying the tr
  7. Arduino Uno software. 
  8. 3 LED lights. 
 
+# Applications
+
 # Coding. 
 The coding part was not difficult as I thought due to some examples being posted online which helped to run the project by taking them as references. There is no library was found online to be used for this project. If you want to take a look at the sources there are useful information and more knowledge about the lie detector. 
 

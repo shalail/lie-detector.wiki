@@ -18,7 +18,7 @@ Our skin is a great thing to know that once the person is actually saying the tr
  7. Arduino Uno software. 
  8. 3 LED lights. 
 
-#Cost
+# Cost
 
 # Design 
 ![FLB6AYEIRSB5UNR LARGE](https://user-images.githubusercontent.com/81600163/168393210-23ac74ea-232b-485b-ab0c-a13059296ea2.jpg)
